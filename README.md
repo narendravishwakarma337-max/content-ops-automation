@@ -1,6 +1,6 @@
 # Content Ops Automation
 
-[![tests](https://github.com/narendrav-ux/content-ops-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/narendrav-ux/content-ops-automation/actions/workflows/tests.yml)
+[![tests](https://github.com/narendravishwakarma337-max/content-ops-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/narendravishwakarma337-max/content-ops-automation/actions/workflows/tests.yml)
 
 Small tools that take repetitive work out of video production operations.
 I work in content operations, where one show can have hundreds of episodes moving through artists, editors, reviewers and delivery.
@@ -16,7 +16,6 @@ I work in content operations, where one show can have hundreds of episodes movin
 | [WhatsApp class tracker](whatsapp-class-tracker/) (personal) | Class recordings and files get lost in group chats | Sorts them into a Google Sheet every day | Node.js, Google Apps Script |
 
 These are cleaned-up public versions. Company names, links, IDs and data have been removed, and every example uses made-up data.
-I built them with help from Claude (AI). I defined the problem, the rules and the checks.
 
 ## Run the tests
 
